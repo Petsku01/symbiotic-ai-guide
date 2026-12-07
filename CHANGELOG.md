@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.0 - 2026-12-07
+
+- Operator docs restructured under docs/getting-started/ (root minimal), CI validator paths synced
+- Backlog-batch1 audit fixes resolved 10 of 12 tracked issues (command drift, backup destructive-hardening, private defaults, auto-commit opt-in, least-privilege baseline, quickstart, templates, script matrix, external-LLM gate, secret/CI guardrails)
+- First semver-tagged release line; history below
+
+## 2026-10-16
+
 ## 2026-10-16
 
 - Memory system replication section added: docs/memory-system/ (ARCHITECTURE with measured sizes, LESSONS (8 production lessons), SETUP (10-step), REPLICATION-README) + tools/memory-operator/ v0.3.0 (6 CLI commands, 7 red tests, restore-check E2E 8 s/7 GB).
