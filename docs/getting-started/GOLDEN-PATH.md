@@ -13,7 +13,7 @@
 ## 10-minute onboarding path
 
 1. **Install Hermes CLI**
- - Follow: [HERMES-INSTALLATION.md](../../HERMES-INSTALLATION.md)
+ - Follow: [HERMES-INSTALLATION.md](HERMES-INSTALLATION.md)
  - If any command differs on your version, run:
  ```bash
  hermes --help
@@ -31,12 +31,12 @@
  ```
 
 3. **Apply safe baseline config**
- - Follow: [HERMES-CONFIGURATION.md](../../HERMES-CONFIGURATION.md)
+ - Follow: [HERMES-CONFIGURATION.md](HERMES-CONFIGURATION.md)
  - Use least-privilege defaults first; avoid full-access profiles unless you intentionally move to advanced trust stage.
  - Add API credentials using `hermes auth add` (Fix 17.10: deprecated-komennot ei mainita verbatim — katso README:n gate-sääntö).
 
 4. **Enable local memory (recommended)**
- - Follow: [LOCAL-EMBEDDINGS-SETUP.md](../../LOCAL-EMBEDDINGS-SETUP.md)
+ - Follow: [LOCAL-EMBEDDINGS-SETUP.md](LOCAL-EMBEDDINGS-SETUP.md)
 
 5. **Run non-destructive validation checks**
  ```bash

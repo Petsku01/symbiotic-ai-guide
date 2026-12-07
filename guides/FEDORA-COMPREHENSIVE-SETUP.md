@@ -204,8 +204,8 @@ systemctl --user status hermes-gateway.service   # active = still running
 
 # What's Next
 
-- **Memory (the real power):** [LOCAL-EMBEDDINGS-SETUP.md](../LOCAL-EMBEDDINGS-SETUP.md) → full 3-layer system: [docs/memory-system/REPLICATION-README.md](../docs/memory-system/REPLICATION-README.md)
-- **Configuration depth:** [HERMES-CONFIGURATION.md](../HERMES-CONFIGURATION.md)
+- **Memory (the real power):** [LOCAL-EMBEDDINGS-SETUP.md](../docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md) → full 3-layer system: [docs/memory-system/REPLICATION-README.md](../docs/memory-system/REPLICATION-README.md)
+- **Configuration depth:** [HERMES-CONFIGURATION.md](../docs/getting-started/HERMES-CONFIGURATION.md)
 - **Automation (cron jobs):** [examples/cron-manifest/README.md](../examples/cron-manifest/README.md)
 
 ---

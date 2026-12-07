@@ -16,9 +16,9 @@ check_file_exists() {
 
 CORE_DOCS=(
   "README.md"
-  "HERMES-INSTALLATION.md"
-  "HERMES-CONFIGURATION.md"
-  "LOCAL-EMBEDDINGS-SETUP.md"
+  "docs/getting-started/HERMES-INSTALLATION.md"
+  "docs/getting-started/HERMES-CONFIGURATION.md"
+  "docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md"
 )
 
 for file in "${CORE_DOCS[@]}"; do

@@ -4,7 +4,7 @@
 
 ## New to AI Partnerships? Start Here!
 
-**[ Beginner Setup Guide](BEGINNER-SETUP.md)**
+**[ Beginner Setup Guide](docs/getting-started/BEGINNER-SETUP.md)**
 *From "Never used Linux" to "Working AI Assistant" in 20-30 minutes*
 
 Perfect if you're on Linux and want to try AI symbiosis without getting lost in technical complexity.
@@ -60,10 +60,10 @@ Documentation from a single human-AI partnership experiment running since Januar
 Follow **[docs/getting-started/GOLDEN-PATH.md](docs/getting-started/GOLDEN-PATH.md)** first.
 
 ### Supporting references (optional deep dives)
-1. **[HERMES-INSTALLATION.md](HERMES-INSTALLATION.md)** - installation details
+1. **[HERMES-INSTALLATION.md](docs/getting-started/HERMES-INSTALLATION.md)** - installation details
 2. **Run `./scripts/quick-setup.sh`** - creates workspace structure and templates (no auto-commit by default; use `--auto-commit` to opt in)
-3. **[HERMES-CONFIGURATION.md](HERMES-CONFIGURATION.md)** - detailed configuration
-4. **[LOCAL-EMBEDDINGS-SETUP.md](LOCAL-EMBEDDINGS-SETUP.md)** - local memory setup (privacy-focused)
+3. **[HERMES-CONFIGURATION.md](docs/getting-started/HERMES-CONFIGURATION.md)** - detailed configuration
+4. **[LOCAL-EMBEDDINGS-SETUP.md](docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md)** - local memory setup (privacy-focused)
 5. **[docs/messaging/SIGNAL-SETUP.md](docs/messaging/SIGNAL-SETUP.md)** - Signal messenger setup (signal-cli, QR linking, systemd daemon)
 6. **Full memory system (episodic DB + 3-layer archive + operator):** [docs/memory-system/REPLICATION-README.md](docs/memory-system/REPLICATION-README.md) — layer map with measured sizes, 8 production lessons, step-by-step replication, and the operator plugin ([tools/memory-operator/](tools/memory-operator/), v0.3.0: manifest/health/audit/restore-check + 7 red tests)
 
@@ -76,9 +76,9 @@ That's it. The rest is reference material.
 | File | What it is |
 |------|------------|
 | [README.md](README.md) | Entry point and navigation |
-| [HERMES-INSTALLATION.md](HERMES-INSTALLATION.md) | Step-by-step install guide |
-| [HERMES-CONFIGURATION.md](HERMES-CONFIGURATION.md) | Detailed config walkthrough |
-| [LOCAL-EMBEDDINGS-SETUP.md](LOCAL-EMBEDDINGS-SETUP.md) | Privacy-respecting AI memory |
+| [HERMES-INSTALLATION.md](docs/getting-started/HERMES-INSTALLATION.md) | Step-by-step install guide |
+| [HERMES-CONFIGURATION.md](docs/getting-started/HERMES-CONFIGURATION.md) | Detailed config walkthrough |
+| [LOCAL-EMBEDDINGS-SETUP.md](docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md) | Privacy-respecting AI memory |
 | [docs/messaging/SIGNAL-SETUP.md](docs/messaging/SIGNAL-SETUP.md) | Signal messenger setup guide |
 | [CHANGELOG.md](CHANGELOG.md) | Concise change history |
 | [LICENSE](LICENSE) | MIT license |

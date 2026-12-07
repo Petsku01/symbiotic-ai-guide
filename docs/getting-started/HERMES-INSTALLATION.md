@@ -2,7 +2,7 @@
 
 ## Validated against
 
-- **Validation basis:** [docs/VALIDATION-BASIS.md](docs/VALIDATION-BASIS.md)
+- **Validation basis:** [docs/VALIDATION-BASIS.md](../VALIDATION-BASIS.md)
 - **Hermes docs/config assumptions:** 2026-07 baseline
 - **Last validated:** 2026-07-01
 
@@ -347,7 +347,7 @@ Follow the [LOCAL-EMBEDDINGS-SETUP.md](LOCAL-EMBEDDINGS-SETUP.md) guide to enabl
 
 ### 2. Configure Identity Files
 
-Use templates from [examples/](examples/) to create:
+Use templates from [examples/](../../examples/) to create:
 - `~/.hermes/workspace/IDENTITY.md`
 - `~/.hermes/workspace/SOUL.md`
 - `~/.hermes/workspace/USER.md`
@@ -542,8 +542,8 @@ After successful installation:
 
 1. **Follow Configuration Guide** - [HERMES-CONFIGURATION.md](HERMES-CONFIGURATION.md)
 2. **Set Up Local Memory** - [LOCAL-EMBEDDINGS-SETUP.md](LOCAL-EMBEDDINGS-SETUP.md)
-3. **Read Philosophy Guide** - [docs/reference/KUU-AI-SETUP-GUIDE.md](docs/reference/KUU-AI-SETUP-GUIDE.md)
-4. **Customize Identity** - Use [examples/](examples/) templates
+3. **Read Philosophy Guide** - [docs/reference/KUU-AI-SETUP-GUIDE.md](../../docs/reference/KUU-AI-SETUP-GUIDE.md)
+4. **Customize Identity** - Use [examples/](../../examples/) templates
 5. **Test Interaction** - Start building your AI partnership!
 
 ## Getting Help
@@ -551,7 +551,7 @@ After successful installation:
 - **Hermes Documentation**: Check built-in help with `hermes --help` and `hermes <subcommand> --help`
 - **GitHub Issues**: https://github.com/nousresearch/hermes-agent/issues
 - **Community**: Join Hermes Discord or forums
-- **Configuration Problems**: Review [docs/reference/FAQ.md](docs/reference/FAQ.md)
+- **Configuration Problems**: Review [docs/reference/FAQ.md](../../docs/reference/FAQ.md)
 
 ---
 

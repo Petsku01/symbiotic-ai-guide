@@ -23,7 +23,7 @@ This guide documents how to configure Hermes to create an AI assistant with pers
 ## Prerequisites
 
 - Hermes installed and configured
-- Local embeddings set up (see LOCAL-EMBEDDINGS-SETUP.md)
+- Local embeddings set up (see docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md)
 - Understanding of git/version control
 - Willingness to give AI genuine autonomy
 

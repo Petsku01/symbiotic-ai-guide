@@ -4,7 +4,7 @@ This guide walks through the complete Hermes setup needed to create an autonomou
 
 ## Validated against
 
-- **Validation basis:** [docs/VALIDATION-BASIS.md](docs/VALIDATION-BASIS.md)
+- **Validation basis:** [docs/VALIDATION-BASIS.md](../VALIDATION-BASIS.md)
 - **Hermes docs/config assumptions:** 2026-07 baseline
 - **Last validated:** 2026-07-01
 

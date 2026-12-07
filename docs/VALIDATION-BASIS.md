@@ -18,10 +18,10 @@ This repository's onboarding and safety documentation is validated against the f
 Core onboarding docs must include a `Validated against` block:
 
 - `README.md`
-- `HERMES-CONFIGURATION.md`
+- `docs/getting-started/HERMES-CONFIGURATION.md`
 - `docs/reference/KUU-AI-SETUP-GUIDE.md`
-- `HERMES-INSTALLATION.md`
-- `LOCAL-EMBEDDINGS-SETUP.md`
+- `docs/getting-started/HERMES-INSTALLATION.md`
+- `docs/getting-started/LOCAL-EMBEDDINGS-SETUP.md`
 
 These markers are checked by CI.
 
