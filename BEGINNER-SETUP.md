@@ -323,7 +323,7 @@ wsl --install -d Ubuntu-24.04
 
 **Update Hermes:**
 ```bash
-sudo npm update -g hermes
+pip install -U hermes-agent
 ```
 
 **More help:**

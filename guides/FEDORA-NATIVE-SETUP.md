@@ -47,7 +47,7 @@ hermes --version
 ## Step 3: Connect to AI (OAuth — Easy Path)
 
 ```bash
-hermes login
+hermes auth add
 ```
 
 Follow the browser prompt to authenticate. This sets up the default model

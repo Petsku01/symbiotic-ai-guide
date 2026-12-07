@@ -6,6 +6,10 @@
 - **Hermes docs/config assumptions:** 2026-07 baseline
 - **Last validated:** 2026-07-01
 
+> **Command drift guard:** validated against the 2026-07 baseline (Hermes v0.21.x,
+> config_version 30). Hermes moves fast — if a command differs on your installed
+> version, run `hermes --help` or `hermes <subcommand> --help` for the current CLI surface.
+
 This guide walks through installing Hermes from scratch on different operating systems. Hermes is the foundation that enables symbiotic AI partnerships.
 
 ## What is Hermes?
@@ -427,11 +431,11 @@ curl -H "Authorization: Bearer ${OPENAI_API_KEY}" \
 
 ## Updating Hermes
 
-### NPM Installation
+### PyPI Installation (Recommended)
 
 ```bash
 # Update to latest version
-npm update -g hermes
+pip install -U hermes-agent
 
 # Check version
 hermes --version

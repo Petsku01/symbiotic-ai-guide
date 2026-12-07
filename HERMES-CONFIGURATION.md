@@ -8,6 +8,10 @@ This guide walks through the complete Hermes setup needed to create an autonomou
 - **Hermes docs/config assumptions:** 2026-07 baseline
 - **Last validated:** 2026-07-01
 
+> **Command drift guard:** validated against the 2026-07 baseline (Hermes v0.21.x).
+> If a command differs on your installed version, run `hermes --help` or
+> `hermes <subcommand> --help` for the current CLI surface.
+
 ## Prerequisites
 
 - Hermes installed and running

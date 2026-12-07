@@ -113,7 +113,7 @@ hermes --version
 # Phase 3: Connect to AI (OAuth — Easy Path)
 
 ```bash
-hermes login
+hermes auth add
 ```
 
 Browser opens — authenticate with your Nous account. Free tier is OK to start.

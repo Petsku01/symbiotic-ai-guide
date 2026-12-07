@@ -10,6 +10,25 @@ This directory contains template files you can copy and customize for your own s
 - **BOOTSTRAP-template.md** - Session startup instructions
 - **MEMORY-examples.md** - Sample memory entries for reference
 
+## Required vs Optional vs Auto-generated
+
+`./scripts/quick-setup.sh` auto-generates a minimal workspace subset; the rest are
+optional manual copies. The single source of truth for each template is this directory.
+
+| File | Category | Source | Created by quick-setup.sh? |
+|------|----------|--------|----------------------------|
+| `IDENTITY.md` | Mandatory | `IDENTITY-template.md` | Yes (auto-generated) |
+| `MEMORY.md` | Mandatory | `MEMORY-examples.md` (reference) | Yes (auto-generated) |
+| `BOOTSTRAP.md` | Recommended | `BOOTSTRAP-template.md` | Yes (auto-generated) |
+| `SOUL.md` | Optional | `SOUL-template.md` | No (copy manually) |
+| `USER.md` | Optional | `USER-template.md` | No (copy manually) |
+
+- **Mandatory** files are required for a working identity/memory baseline and are
+  created automatically by `quick-setup.sh`.
+- **Recommended** files improve session continuity; `BOOTSTRAP.md` is also auto-created.
+- **Optional** files enrich personality/context but are not required; copy them from
+  this directory and drop the `-template` suffix.
+
 ## How to Use
 
 1. Copy each template to your Hermes workspace directory

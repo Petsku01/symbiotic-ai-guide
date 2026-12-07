@@ -17,13 +17,21 @@ chmod +x *.sh
 
 ## Available Scripts
 
-| Script | Purpose |
-|--------|---------|
-| `quick-setup.sh` | Create workspace structure and identity templates (optional `--auto-commit`) |
-| `security-audit.sh` | Check file permissions and exposed secrets |
-| `backup-workspace.sh` | Backup workspace to external location (private destination directory required) |
-| `session-stats.sh` | Display session and token usage stats |
-| `memory-search-test.sh` | Test memory search quality |
+All scripts in this directory are canonical (actively maintained and used by CI).
+Legacy/deprecated automation lives under `tools/automation/` (see that directory's
+canonical-vs-legacy matrix), not here.
+
+| Script | Purpose | Status |
+|--------|---------|--------|
+| `quick-setup.sh` | Create workspace structure and identity templates (optional `--auto-commit`) | Canonical |
+| `security-audit.sh` | Check file permissions and exposed secrets | Canonical |
+| `backup-workspace.sh` | Backup workspace to external location (private destination directory required) | Canonical |
+| `session-stats.sh` | Display session and token usage stats | Canonical |
+| `memory-search-test.sh` | Test memory search quality | Canonical |
+| `validate-docs-safety.sh` | CI gate: denylist commands, backup hardening, approval workflow markers | Canonical (CI) |
+| `smoke-test-onboarding-commands.sh` | CI gate: onboarding command smoke tests | Canonical (CI) |
+| `check-markdown-links.sh` | CI gate: markdown relative link check | Canonical (CI) |
+| `run-adversarial-checks.sh` | CI gate: prompt-injection / approval-gate / secret-pattern tests | Canonical (CI) |
 
 ## Usage Examples
 
